@@ -20,6 +20,7 @@ aimlabs.com
 aimlabspages.kinsta.cloud
 airbrake.io
 aistudio.google.com
+akkadia.org
 alberta.ca
 algolia.com
 alienwarearena.com
@@ -46,6 +47,7 @@ artstation.com
 artstationmedia.com
 atwiki.jp
 audioscrobbler.com
+aukro.cz
 auntmia.com
 autodesk.net
 av-connection.com
@@ -117,6 +119,7 @@ codebrowser.dev
 cohere.com
 comazo.de
 completeaccess.audio
+coolserver-coolleo.com
 copernicus.eu
 corecode.io
 coreweave.com
@@ -133,6 +136,7 @@ cursor.com
 cybersecurity-help.cz
 darkproject.eu
 databricks.com
+datadoghq.com
 dating.com
 daz3d.com
 decky.xyz
@@ -154,6 +158,7 @@ dnb.com
 dogpile.com
 dola.com
 dolby.com
+drivesaversdatarecovery.com
 duolingo.com
 dyson.ae
 dyson.at
@@ -217,6 +222,7 @@ elastic.co
 elevenreader.io
 elgato.com
 elgiganten.se
+embedded.com
 engagor.com
 enscape3d.com
 entrust.com
@@ -500,6 +506,7 @@ ribbonsoft.com
 robinfrontend-pa.googleapis.com
 rockthejvm.com
 romsgames.net
+rose-hulman.edu
 ruckuswireless.com
 rustdesk.com
 safebooru.org
@@ -507,6 +514,7 @@ samsclub.com
 sans.edu
 sb-cd.com
 sbom.sh
+scdn.co
 schaeffler.com
 schenker-tech.de
 screamingfrog.co.uk
@@ -516,6 +524,7 @@ seagate.com
 securitytrails.com
 seekvectorlogo.net
 selezen.club
+selinc.com
 sendy.jp
 sequoia.apple.com
 serato.com
